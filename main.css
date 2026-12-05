@@ -1,0 +1,220 @@
+:root {
+  --bg-gray: #6e6e6e;
+  --card-black: #090909;
+  --sub-card-bg: #111111;
+  --mini-box-bg: #161616;
+  --heading-red: #a31c1c;
+  --heading-red-hover: #bd2626;
+  --body-red: #ce7878;
+  --body-red-soft: #a66262;
+  --border-red: rgba(163, 28, 28, 0.35);
+  --pill-bg: rgba(163, 28, 28, 0.14);
+}
+
+.lato-thin {
+  font-family: "Lato", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+}
+
+.lato-light {
+  font-family: "Lato", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.lato-regular {
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.lato-bold {
+  font-family: "Lato", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.lato-black {
+  font-family: "Lato", sans-serif;
+  font-weight: 900;
+  font-style: normal;
+}
+
+.lato-thin-italic {
+  font-family: "Lato", sans-serif;
+  font-weight: 100;
+  font-style: italic;
+}
+
+.lato-light-italic {
+  font-family: "Lato", sans-serif;
+  font-weight: 300;
+  font-style: italic;
+}
+
+.lato-regular-italic {
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.lato-bold-italic {
+  font-family: "Lato", sans-serif;
+  font-weight: 700;
+  font-style: italic;
+}
+
+.lato-black-italic {
+  font-family: "Lato", sans-serif;
+  font-weight: 900;
+  font-style: italic;
+}
+
+.page-bg {
+  background-color: var(--bg-gray);
+  color: var(--body-red);
+}
+
+.main-card {
+  background-color: var(--card-black);
+  border: 1px solid var(--border-red);
+}
+
+.card-header {
+  background-color: rgba(9, 9, 9, 0.96);
+  backdrop-filter: blur(6px);
+}
+
+.sub-card {
+  background-color: var(--sub-card-bg);
+}
+
+.mini-box {
+  background-color: var(--mini-box-bg);
+}
+
+.heading-red {
+  color: var(--heading-red);
+}
+
+.body-red {
+  color: var(--body-red);
+}
+
+.body-red-soft {
+  color: var(--body-red-soft);
+}
+
+.hover-heading:hover {
+  color: var(--heading-red-hover);
+}
+
+.border-red-muted {
+  border-color: var(--border-red);
+}
+
+.divider-red {
+  background-color: var(--border-red);
+}
+
+.btn-primary {
+  background-color: var(--heading-red);
+  color: #f3d6d6;
+  border: 1px solid var(--heading-red);
+}
+
+.btn-primary:hover {
+  background-color: var(--heading-red-hover);
+  border-color: var(--heading-red-hover);
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: var(--body-red);
+  border: 1px solid var(--border-red);
+}
+
+.btn-outline:hover {
+  border-color: var(--heading-red);
+  color: #e6a8a8;
+  background-color: var(--pill-bg);
+}
+
+.tag-pill {
+  background-color: var(--pill-bg);
+  color: var(--body-red);
+  border: 1px solid var(--border-red);
+}
+
+.skill-chip {
+  background-color: var(--mini-box-bg);
+  color: var(--body-red);
+  border: 1px solid var(--border-red);
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.skill-chip:hover {
+  border-color: var(--heading-red);
+  transform: translateY(-1px);
+}
+
+.filter-btn {
+  background-color: transparent;
+  color: var(--body-red-soft);
+  border: 1px solid var(--border-red);
+  transition: all 0.2s ease;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  background-color: var(--heading-red);
+  color: #f3d6d6;
+  border-color: var(--heading-red);
+}
+
+.nav-link.active-link {
+  color: var(--heading-red-hover);
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+
+.contact-icon-badge {
+  background-color: var(--mini-box-bg);
+  color: var(--body-red);
+  border: 1px solid var(--border-red);
+  transition: border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
+}
+
+.contact-icon-badge:hover,
+.group:hover .contact-icon-badge {
+  border-color: var(--heading-red);
+  color: #f3d6d6;
+  background-color: var(--heading-red);
+  transform: translateY(-2px);
+}
+
+.contact-subtle-text {
+  color: var(--body-red-soft);
+  transition: color 0.2s ease;
+}
+
+.group:hover .contact-subtle-text {
+  color: var(--body-red);
+}
+
+.modal-backdrop {
+  background-color: rgba(0, 0, 0, 0.82);
+  backdrop-filter: blur(3px);
+}
+
+.toast-box {
+  background-color: var(--heading-red);
+  color: #f3d6d6;
+  border: 1px solid var(--border-red);
+}
+
+.toast-box.show {
+  opacity: 1;
+  transform: translateY(0);
+}
